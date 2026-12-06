@@ -92,6 +92,7 @@ function includeEmberScripts(i18nInfo) {
         "/scripts/sdp_global.js", // NO I18N
         "/scripts/notifications.js", // NO I18N
         "/scripts/sdp_components.js", // NO I18N
+        "/scripts/sdp-jalali.js", // NO I18N
         "/scripts/hbs_template.js", // NO I18N
     "/scripts/servicedesk_ember.js", // NO I18N
         "/scripts/ember_common.js" //NO I18N
