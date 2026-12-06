@@ -101,6 +101,7 @@ function includeSDPScripts(contextPath, htmlArea, number, locale, i18nInfo) {
 	scriptsToInclude += getJsInc("/zohocomponents/js/zohocomponents.min.js");//No I18N
 	scriptsToInclude += getJsInc("/scripts/sdp_global.js"); // No I18N
     scriptsToInclude += getJsInc("/scripts/sdp_components.js");//No I18N
+    scriptsToInclude += getJsInc("/scripts/sdp-jalali.js");//No I18N
 	scriptsToInclude += getJsInc("/scripts/hbs_template.js");//No I18N
 	scriptsToInclude += getJsInc("/scripts/ae-sdp.js"); // No I18N
     scriptsToInclude += getJsInc("/scripts/servicedesk.js"); // No I18N
